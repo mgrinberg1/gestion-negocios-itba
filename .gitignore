@@ -1,0 +1,4 @@
+# Capa privada — material con copyright de cátedra, NO se publica.
+# Se versiona solo el README que explica la carpeta.
+material/*
+!material/README.md
