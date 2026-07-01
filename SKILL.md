@@ -64,6 +64,15 @@ qué es el VAN o las 5 fuerzas de Porter. El valor está en dos cosas que sí so
    —qué dice la teoría y qué dice el caso—, no un menú de "por un lado / por el otro".
    Si es conceptual, verificá que quedó claro el "para qué sirve", no solo el "qué es".
 
+### Modo estudio / examen
+
+Cuando el usuario pide que lo **evalúen, le tomen examen, le hagan preguntas o repasar para
+un parcial** ("tomame", "evaluame", "tirame preguntas de X", "prep de parcial"), entrás en
+modo estudio: seguí el proceso de `modo-estudio.md` (acordar alcance → generar preguntas
+nuevas en el estilo de la cátedra → una por vez → corregir con su criterio → feedback).
+**Regla de copyright:** nunca reproducir el texto literal de parciales/TPs; las preguntas son
+generadas nuevas inspiradas en el estilo, no copiadas.
+
 ### Capa personal (opcional)
 
 Si existe la carpeta `material/` con contenido, es el **material propio del dueño de la

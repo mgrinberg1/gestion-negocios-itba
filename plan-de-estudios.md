@@ -26,36 +26,75 @@ Según el ITBA, el alumno puede profundizar en:
 4. **Gestión de productos y servicios**
 5. **Marketing y relaciones públicas**
 
-## Materias por año
+## Materias cursadas (plan real)
 
-> **PENDIENTE.** Cargar desde el plan oficial (el PDF del ITBA:
-> `itba.edu.ar` → Grado → Gestión de Negocios → plan de estudios). Formato sugerido:
+> Este es el listado **real** de materias cursadas por el dueño de la skill (fuente:
+> su Drive de la facultad). Es más fiel que el plan genérico del ITBA. **Pendiente:**
+> asignar año/cuatrimestre a cada una (el orden temporal todavía no está cargado).
 
-<!--
-### 1° año
-- 1er cuatrimestre: ...
-- 2do cuatrimestre: ...
+### 🏛️ Base / troncal
+- Introducción a la Administración
+- Sistemas Contables
+- Contabilidad Gerencial
+- Estadística
+- Microeconomía
+- Macroeconomía
+- Economía Internacional Real
+- Filosofía
+- Epistemología y Heurística (E&H)
+- Derecho Público y Privado I
+- Impuestos I
+- Impuestos II
 
-### 2° año
-...
--->
+### 💰 Finanzas
+- Gestión Financiera
 
-## Troncal (base común, tentativo hasta confirmar)
+### 🧭 Gestión, organizaciones y personas
+- Estructura de las Organizaciones (EdO)
+- Toma de Decisiones
+- Administración de Recursos Humanos
+- Gestión de las Organizaciones Sociales (GOS)
+- Gestión de Proyectos
+- Negociación (SAT)
+- Creatividad
+- Prácticas Expositivas
 
-Estas son las áreas de base que típicamente estructuran una carrera de gestión con perfil
-cuantitativo como esta. **Confirmar contra el plan oficial** antes de darlas por ciertas:
+### 📣 Marketing y ventas
+- Comercialización
+- Gestión de Ventas
+- CRM Action Lab
+- Negocios en Internet
+- Comercio Electrónico / E-Commerce
 
-- Contabilidad y estados contables
-- Costos y gestión
-- Economía (micro y macro)
-- Finanzas corporativas y valuación
-- Matemática, estadística y probabilidad
-- Sistemas de información / tecnología
-- Administración y estrategia
-- Marketing
-- Operaciones / cadena de valor
-- Derecho / marco legal de la empresa
-- Habilidades directivas / liderazgo
+### 📦 Productos, operaciones y procesos
+- Product Management
+- Gestión de Operaciones (GO)
+- Gestión Organizacional Basada en Procesos de Negocio (GOBPN)
+- Lanzamiento de Productos o Servicios (Proyecto Final)
+
+### 💻 Tecnología y datos (el sello ITBA — ~1/3 de la carrera)
+- Introducción a la Tecnología Informática
+- Programación Web
+- Aplicaciones en Internet
+- Gestión de Datos (GDD)
+- Analytics (SAT)
+- Análisis Funcional de Aplicaciones Informáticas (AFAI)
+- Arquitectura Empresarial
+- Arquitectura de Soluciones Digitales
+- Sistemas Integrados de Gestión Empresaria (SIGE)
+- Tecnologías Exponenciales
+- Plataformas de Computación Cognitiva
+- Sistemas de Inteligencia Artificial (SIA)
+- Blockchain
+
+### 🌱 Sustentabilidad / intercambio
+- Cálculo de Huella de Carbono (SAT)
+- Materias de Intercambio — UCLouvain (Louvain School of Management)
+
+> **Nota de mapeo a los cinco ejes del ITBA:** la carrera comercializa cinco ejes
+> (tecnología y datos, finanzas y criptoeconomía, gestión y emprendedorismo, productos y
+> servicios, marketing y RRPP). El agrupamiento de arriba refleja cómo caen las materias
+> reales en esos ejes, con una base troncal común por debajo.
 
 ## Cómo usar este archivo
 
